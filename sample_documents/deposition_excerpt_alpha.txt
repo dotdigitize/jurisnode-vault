@@ -1,0 +1,3 @@
+Deposition excerpt from a fictional matter. Witness Dana Lee states that the shipment arrived at the warehouse on March 7, three days after the date listed in the purchase order. The witness also states that the receiving clerk logged visible carton damage on the same afternoon.
+
+This sample is synthetic and is included only for local testing of document ingestion, retrieval, and source grounded answers.
