@@ -1,0 +1,8 @@
+Dummy Deposition Summary Sample
+
+The project manager testified that the first missed milestone occurred after a component shipment was delayed. The witness recalled sending a cure notice but could not identify the exact attachment used.
+
+The witness stated that the buyer continued using part of the delivered system while reserving rights under the services agreement. Counsel marked the implementation calendar and three status emails as exhibits.
+
+The testimony leaves a gap around whether the revised go-live date was accepted in writing or only discussed during a weekly call.
+

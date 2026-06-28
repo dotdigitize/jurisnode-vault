@@ -1,9 +1,25 @@
 # Case Study
 
-JurisNode Vault demonstrates a local document intelligence architecture for sensitive-text workflows. The prototype separates the desktop interface, local API layer, persistent case memory, retrieval logic, and local model calls so each part can be tested independently.
+## Context
 
-The backend stores source text and chunks in SQLite, which keeps the demo easy to inspect and reset. Retrieval combines keyword scoring with optional vector similarity. If Ollama or the embedding model is unavailable, ingestion and queries continue with keyword retrieval and a clear warning.
+JurisNode Vault explores a local workflow for reviewing a small set of fictional legal documents. The prototype focuses on indexing, retrieval, traceability, and clear boundaries around what the system can and cannot do.
 
-The query path is intentionally grounded. A user question is matched against stored chunks, the selected source excerpts are placed into the local model prompt, and the answer includes source chunks. The system message instructs the model not to speculate or provide legal advice.
+## Approach
 
-This repository uses synthetic legal-style documents only. It is designed to demonstrate engineering decisions around local AI orchestration, not to process real client material or replace professional legal review.
+The backend stores matters, documents, chunks, and chat history in SQLite. Documents are chunked and embedded with a deterministic local token-vector method so the repository works without network access or model downloads. Ollama integration is isolated behind a small client and can be enabled for local generation.
+
+The frontend exposes the core workflow: ingest text, inspect indexed documents, ask a question, and review the retrieval log used to ground the answer.
+
+## Constraints
+
+- Dummy documents only.
+- Local Ollama only for model calls.
+- No external APIs.
+- No raw SQL tools exposed to users.
+- No Python execution sandbox or dynamic code execution.
+- No legal advice claims.
+
+## Current Limits
+
+The retrieval layer is intentionally simple and does not replace production embeddings, ranking, document parsing, audit controls, or legal review. It is suitable for local prototyping and testable engineering discussion.
+

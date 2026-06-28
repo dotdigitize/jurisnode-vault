@@ -1,0 +1,8 @@
+Dummy Client Intake
+
+The client reports a contract dispute involving delayed software implementation, disputed invoices, and disagreement over whether change orders expanded the project scope. The client wants a chronology of notices, milestone dates, and payment demands.
+
+The client provided a services agreement, five email threads, a draft termination letter, and notes from calls with the vendor. No original legal advice is requested in this prototype intake.
+
+The review goal is to identify document themes, factual gaps, and evidence that should be checked by a qualified professional outside this demo system.
+

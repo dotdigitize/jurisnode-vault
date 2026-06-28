@@ -1,3 +1,7 @@
-Fictional contract dispute summary. North Pier Components and Alder Field Supply signed a supply agreement requiring delivery of replacement parts by March 4. The agreement includes a notice clause requiring written notice of nonconforming goods within five business days of receipt.
+Dummy Contract Dispute Summary
 
-The buyer alleges late delivery and damaged packaging. The seller denies responsibility for handling damage after carrier pickup.
+The buyer and supplier entered a services agreement for a staged software deployment. The buyer alleges that the supplier missed two delivery milestones and failed to provide a working data migration tool by the revised launch date.
+
+The supplier states that the buyer delayed approval of change orders and withheld access to production data. Email excerpts show both sides discussing a cure period, revised acceptance testing, and disputed invoice amounts.
+
+Key documents include the master services agreement, statement of work, milestone calendar, invoice ledger, cure notice, and project status emails. The sample record is fictional and exists only for local prototype testing.
