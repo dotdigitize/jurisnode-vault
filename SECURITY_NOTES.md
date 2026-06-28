@@ -1,13 +1,25 @@
 # Security Notes
 
-JurisNode Vault is a local engineering prototype. It is not a legal advice product and must not be used as a substitute for an attorney.
+SPDX-License-Identifier: Apache-2.0
 
-- The repository includes only dummy legal sample files.
-- The backend is designed for `127.0.0.1` local development.
-- No paid APIs or external model providers are used.
-- Ollama calls are made to a configurable local endpoint.
-- The API does not expose raw SQL.
-- The API does not expose arbitrary Python execution.
-- SQLite files and `.env` files are ignored by Git.
+JurisNode Vault is a local engineering prototype for fictional dummy legal documents. It is not a legal advice product, production security system, or compliance certification.
 
-Any controlled execution patterns added in the future should be documented as experimental developer tooling, not a security boundary. Real client data, privileged documents, or confidential records require a separate threat model and security review before use.
+## Local-Only Default
+
+Run the backend on `127.0.0.1`, keep Ollama local, and store the SQLite database and documents on trusted local hardware. No external model API is required by default.
+
+## Application Boundary
+
+The API does not expose raw SQL endpoints, a SQL console, shell execution, arbitrary Python execution, or privileged developer tools. Database operations are handled through application code and parameterized queries.
+
+## User Responsibilities
+
+Users are responsible for encryption, access control, host security, backups, deletion, retention policies, audit logging, and privacy review. SQLite is unencrypted by default.
+
+## Public Exposure Risk
+
+Do not expose the backend, frontend, Ollama service, database, or uploaded documents to the public internet without a security review. Public exposure can create confidentiality, privilege, privacy, unauthorized access, and model abuse risks.
+
+## Confidential Documents
+
+Do not run the system with privileged, confidential, regulated, or client-identifying documents until reviewed for professional responsibility, security, privacy, firm policy, and jurisdiction-specific requirements.
